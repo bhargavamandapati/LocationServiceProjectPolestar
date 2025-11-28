@@ -1,6 +1,5 @@
 package com.example.infosysproject
 
-import LocationDataViewModel
 import android.os.Bundle
 import android.view.View
 import android.widget.ProgressBar
